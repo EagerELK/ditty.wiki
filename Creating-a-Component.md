@@ -46,7 +46,7 @@ module Ditty
 
       def navigation
         [
-          { order: 50, link: '/billing/', text: 'Billing', target: ::Billing::Invoice, icon: 'sticky-note' },
+          { order: 50, link: '/invoices', text: 'Billing', target: ::Billing::Invoice, icon: 'sticky-note' },
         ]
       end
     end
