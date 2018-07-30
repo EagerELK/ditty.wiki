@@ -1,7 +1,8 @@
-Welcome to the ditty wiki!
+Ditty is an opinionated wrapper around the Sinatra Ruby framework. It has all the functionality of Sinatra plus a couple of extra features and pre setup functionality so that you can get coding right away, and not worry about stuff like logging and DB connections.
 
 Read about
 
+* [[Opinions]]
 * [[Setting up your project|Project Setup]]
 * [[Creating a component]]
 * [[Routes]]
