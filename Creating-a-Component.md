@@ -80,7 +80,7 @@ This registers the component's views folder. Place all the views related to your
 def routes
 ```
 
-This defines all the routes the component will expose through its various controllers. They will be passed directly to [`Rack::URLMap.new`](http://www.rubydoc.info/gems/rack/Rack/URLMap)
+This defines all the routes the component will expose through its various controllers. They will be passed directly to [`Rack::URLMap.new`](http://www.rubydoc.info/gems/rack/Rack/URLMap). The method should return a hash, with the path of the route as the key, and the controller for the path as the value.
 
 #### Navigation
 
@@ -88,4 +88,10 @@ This defines all the routes the component will expose through its various contro
 def navigation
 ```
 
-This defines the front end for your routes. All links defined in this method will appear in the sidebar of the project.
+This defines the front end for your routes. All links defined in this method will appear in the sidebar of the project. The method should return an array of hashes. Each hash should contain the following keys:
+
+* order: An integer that indicates where the nav item should appear in the side bar. The lower the number, the higher the item will appear.
+* link: The destination of the link. This can be internal or external. This is used in the `href` of the generated link.
+* text: The text shown to the user in the sidebar.
+* icon: The font awesome icon to be shown along with the text.
+* target: Optional - The model or controller this link targets. It's used in the policy check to determine if the link should be shown or not.
