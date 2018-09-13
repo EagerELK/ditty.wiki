@@ -1,3 +1,5 @@
+This page speaks to some of the [Opinions](Opinions) in Ditty.
+
 Logging in Sinatra can be deceptively difficult to set up in a consistent and elegant way. Some background reading:
 
 * [Production Logging in Sinatra](https://spin.atomicobject.com/2013/11/12/production-logging-sinatra/)
